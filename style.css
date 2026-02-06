@@ -1,0 +1,116 @@
+/* 1. O Reset padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Garante que o padding não aumente o tamanho da caixa */
+}
+
+/* Variáveis de Cores */
+:root {
+    --pagina: hsl(220, 20%, 10%);
+    --container: hsl(220, 20%, 18%);
+    --txt: hsl(0, 0%, 95%);
+
+    /* Gradientes Vibrantes */
+    --grad-abaixo: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%);
+    --grad-normal: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+    --grad-sobrepeso: linear-gradient(135deg, #f1c40f 0%, #f39c12 100%);
+    --grad-obesidade: linear-gradient(135deg, #e67e22 0%, #d35400 100%);
+    --grad-obsGrave: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+}
+
+/* 2. Centralização perfeita do Card */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    background: linear-gradient(to bottom, var(--pagina), var(--container));
+    color: var(--txt);
+    text-align: center;
+}
+
+.container {
+    background: linear-gradient(to bottom, var(--pagina), var(--container));
+    box-shadow: 5px 5px 10px 2px;
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    padding: 100px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    box-shadow: 0px 5px 5px;
+}
+
+.label {
+    margin-bottom: 5px;
+}
+
+.input {
+    margin-bottom: 20px;
+}
+
+input {
+    border: none;
+    border-radius: 5px;
+    width: 150px;
+    padding: 3px;
+}
+
+input:focus {
+    outline: none;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.botao {
+    margin-bottom: 20px;
+    border: none;
+    transition: 0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
+    backface-visibility: hidden;
+    transform: translateZ(0);
+    outline: 1px solid transparent;
+    perspective: 1000px;
+    /* Cria um contexto 3D que estabiliza o render */
+}
+
+.botao:hover {
+    transform: scale(1.05);
+}
+
+#res {
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+/* CORES Conforme resultados do IMC */
+.abaixo {
+    background: var(--grad-abaixo);
+}
+
+.normal {
+    background: var(--grad-normal);
+}
+
+.sobrepeso {
+    background: var(--grad-sobrepeso);
+}
+
+.obesidade {
+    background: var(--grad-obesidade);
+}
+
+.obsGrave {
+    background: var(--grad-obsGrave)
+}
